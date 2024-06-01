@@ -12,6 +12,8 @@
 
 ![image](https://github.com/Artyom-kurguzkin/CC-ASRS/assets/10873919/a0451f79-cc4c-4367-a92e-438589d4ae4e)
 
+The Wokwi project is available here: https://wokwi.com/projects/394173930880344065
+
 <br>
 
 ---
