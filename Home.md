@@ -1,3 +1,28 @@
 Welcome to the CC-ASRS wiki!
 
-Here we guide you how to build this project on your own using the source code and configuration files
+Here you can find all information about the project and how to build it on your own using the source code and configuration files.
+
+If you want to learn more about the projct, see:
+
+[Overview](https://github.com/Artyom-kurguzkin/CC-ASRS/wiki/Overview) 
+
+[How the robot works](https://github.com/Artyom-kurguzkin/CC-ASRS/wiki/How-the-robot-works)
+
+
+<br>
+
+---
+
+If you want to build it see 
+
+[Configure GKE](https://github.com/Artyom-kurguzkin/CC-ASRS/wiki/Steps-to-configure-GKE)
+
+[Configure MQTT nodes](https://github.com/Artyom-kurguzkin/CC-ASRS/wiki/Configure-MQTT-nodes)
+
+[Configure mongodb nodes](https://github.com/Artyom-kurguzkin/CC-ASRS/wiki/configure-mongodb-nodes)
+
+
+
+
+
+
