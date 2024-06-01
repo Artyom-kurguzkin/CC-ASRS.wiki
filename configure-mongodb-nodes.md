@@ -1,4 +1,4 @@
-# How top onfigure  connection with mongodb Atlas
+## How top configure connection with mongodb Atlas
 
 ---
 
