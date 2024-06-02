@@ -21,6 +21,8 @@ If you want to build it see
 
 [Configure mongodb nodes](https://github.com/Artyom-kurguzkin/CC-ASRS/wiki/configure-mongodb-nodes)
 
+[Configure google sheets](https://github.com/Artyom-kurguzkin/CC-ASRS/wiki/configure-google-sheet-nodes)
+
 [Configure authentication app](https://github.com/Artyom-kurguzkin/CC-ASRS/wiki/configure-authentication-with-firebase)
 
 
