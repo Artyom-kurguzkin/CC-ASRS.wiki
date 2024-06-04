@@ -14,7 +14,7 @@ Then, add users
 
 # Prepare firebase hosting and cloud functions
 
-In the Firebase console, login with the same google account. You should now see your existing GKE project. Select it and add web application. Note the configs for connecting firebase to your code. 
+In the Firebase console, login with the same google account. You should now see your existing GKE project. Select it and add web application. Note the configs for connecting firebase to your code. In the same console, double check that functions and authentication features are enabled.
 
 Install nodejs, then navigate to you project folder
 
