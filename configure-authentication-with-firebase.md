@@ -10,14 +10,22 @@ Then, add users
 
 <br>
 
+---
+
+# Prepare firebase hosting and cloud functions
+
 In the Firebase console, login with the same google account. You should now see your existing GKE project. Select it and add web application. Note the configs for connecting firebase to your code. 
 
 Install nodejs, then navigate to you project folder
 
 ```
 $ npm install firebase-tools -g
-$ firebase init hosting
+$ firebase init
 ```
+
+* choose hosting and cloud functions. You should have `index.html` in `public` folder and `index.js` in in `functions` folder
+
+<br>
 
 ```
 $ firebase serve
@@ -26,10 +34,47 @@ $ firebase serve
 * spins web app locally
 
 
-
 ```
 $ firebase deploy
 ```
 
 * returns HTTPS URL accessible through the Internet. 
+
+<br>
+
+At this stage you can run the d8d258a0ed454ff557bac38ff67408ce3115a43a commit with no problem. The following section covers the step that have been done to address security the [security issue](https://github.com/Artyom-kurguzkin/CC-ASRS/issues/1) (not solved yet).
+
+<br>
+
+---
+
+# setting up dynamic backend
+
+One solution is to make role-decisions in the back end and send back urls afterwards. Firebase cloud function supports Express integration. This attempt is kept in the `better-login-page` branch. 
+
+```
+$ npm install
+```
+
+* will load dependencies speciofied in `package.json` 
+
+Currently, the express routes seem to work and they even asynchronously send log data back to nodered, but front has broken. 
+
+
+
+
+
+
+
+
+---
+
+
+
+
+
+
+
+
+
 
