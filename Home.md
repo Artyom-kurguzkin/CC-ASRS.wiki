@@ -1,6 +1,6 @@
 Welcome to the CC-ASRS wiki!
 
-Here you can find all information about the project and how to build it on your own using the source code and configuration files.
+Here you can find information about the project and how to build it on your own using the source code and configuration files from the Code section.
 
 If you want to learn more about the projct, see:
 
