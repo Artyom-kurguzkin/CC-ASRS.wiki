@@ -20,6 +20,9 @@ The Wokwi project is available here: https://wokwi.com/projects/3941739308803440
 
 ## Wifi
 
+Uses `WiFi`, `WiFiClientSecure` libraries to connect to Wokwi's router. 
+
+We send regular keep alives through established MQTT channel to prevent Wokwi's firewall from closing connection (also useful for troubleshooting overall)
 
 <br>
 
@@ -27,9 +30,15 @@ The Wokwi project is available here: https://wokwi.com/projects/3941739308803440
 
 ## MQTTS
 
+TLS certificate is generated using the one stored by HiveMQ. See: https://github.com/Artyom-kurguzkin/CC-ASRS/wiki/Configure-MQTT-nodes
+
+
 
 <br>
 
 ---
 
 ## Actuators 
+
+Currently only do a simple rotation as proof of concept when MQTT signal is received. The signal already contains coordinates for medication boxes, so independent work can be undertaken to complete the robot. 
+
