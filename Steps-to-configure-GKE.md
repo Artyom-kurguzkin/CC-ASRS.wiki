@@ -36,7 +36,7 @@ I assume it is using google's CDN, because the load balancer is region-bounded, 
 
 <br>
 
-4. put password on nodered. this one has issues. Settings are not presistent with deployment, so they are wiped out whenever the container is redepoloyed. 
+4. put password on nodered. this one has issues. Settings are not presistent with deployment, so they are wiped out whenever the container is redeployed! Can be fixed using Persistent Volumes. We did not bother because it was a learning project with time constrains.  
 
 First, access the kubernetes pod we have set up.
 
