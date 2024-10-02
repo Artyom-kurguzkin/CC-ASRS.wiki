@@ -4,7 +4,7 @@ Here you can find all information about the project and how to build it on your 
 
 If you want to learn more about the projct, see:
 
-[Overview](https://github.com/Artyom-kurguzkin/CC-ASRS/wiki/Overview) 
+[Overview](https://github.com/Artyom-kurguzkin/CC-ASRS/wiki/Architecture-overview) 
 
 [How the robot works](https://github.com/Artyom-kurguzkin/CC-ASRS/wiki/How-the-robot-works)
 
